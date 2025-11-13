@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>⏰ Digital Clock App | Dom Manipulation</title>
+    <style>
+      body {
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Poppins", sans-serif;
+      }
+
+      .container {
+        width: 500px;
+        padding: 30px;
+        border-radius: 20px;
+        background: rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(15px) saturate(180%);
+        -webkit-backdrop-filter: blur(15px) saturate(180%);
+        border: 1px solid rgba(255, 255, 255, 0.25);
+        box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37);
+        text-align: center;
+        color: white;
+      }
+
+      h1 {
+        margin-bottom: 10px;
+      }
+
+      h2 {
+        font-size: 48px;
+        margin: 20px 0;
+      }
+
+      /* 🌈 Stylish Glassmorphic Buttons */
+      button {
+        background: rgba(255, 255, 255, 0.2);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        color: white;
+        padding: 12px 24px;
+        margin: 10px;
+        border-radius: 12px;
+        font-size: 18px;
+        font-weight: 500;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        backdrop-filter: blur(10px);
+      }
+
+      button:hover {
+        background: rgba(255, 255, 255, 0.35);
+        transform: translateY(-3px);
+        box-shadow: 0 8px 25px rgba(255, 255, 255, 0.2);
+      }
+
+      /* 🌟 Optional: Different colors for actions */
+      #plusBtn {
+        box-shadow: 0 0 10px rgba(0, 255, 150, 0.4);
+      }
+
+      #minusBtn {
+        box-shadow: 0 0 10px rgba(255, 50, 50, 0.4);
+      }
+
+      #resetBtn {
+        box-shadow: 0 0 10px rgba(255, 255, 0, 0.4);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>⏰</h1>
+      <h2 id="time">HH:MM:SS</h2>
+      <h2 id="date">DD:MM:YYYY</h2>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
